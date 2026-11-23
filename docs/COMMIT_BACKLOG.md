@@ -37,7 +37,7 @@ and commits. Changes must be **additive** — the work was graded.
 
 ## Queue
 
-- [ ] **B1 — .gitignore + remove accidental junk.** `git rm --cached` `.DS_Store` and `city_day 2.csv`
+- [x] **B1 — .gitignore + remove accidental junk.** `git rm --cached` `.DS_Store` and `city_day 2.csv`
       (re-confirm still byte-identical to `city_day.csv` first); add ignore entries for `.DS_Store`,
       `.ipynb_checkpoints/`, `__pycache__/`, `.venv/`. Does not touch the notebook.
 - [ ] **B2 — README.md.** Explain the problem, the five datasets and their columns, how to run the
@@ -76,3 +76,4 @@ and commits. Changes must be **additive** — the work was graded.
 ## Log
 
 2026-10-28 - audit - docs: add commit backlog from repo audit
+2026-11-23 - B1 - chore: add .gitignore and remove accidental .DS_Store and duplicate city_day 2.csv
