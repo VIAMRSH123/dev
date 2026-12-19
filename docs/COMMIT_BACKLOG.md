@@ -40,7 +40,7 @@ and commits. Changes must be **additive** — the work was graded.
 - [x] **B1 — .gitignore + remove accidental junk.** `git rm --cached` `.DS_Store` and `city_day 2.csv`
       (re-confirm still byte-identical to `city_day.csv` first); add ignore entries for `.DS_Store`,
       `.ipynb_checkpoints/`, `__pycache__/`, `.venv/`. Does not touch the notebook.
-- [ ] **B2 — README.md.** Explain the problem, the five datasets and their columns, how to run the
+- [x] **B2 — README.md.** Explain the problem, the five datasets and their columns, how to run the
       notebook (from the repo root, since paths are relative), the notebook's sections, and what is
       recorded in its stored output. Be explicit about the notebook's state (see Observations): which
       cells have stored outputs and which do not. Quote findings only as recorded.
@@ -77,3 +77,4 @@ and commits. Changes must be **additive** — the work was graded.
 
 2026-10-28 - audit - docs: add commit backlog from repo audit
 2026-11-23 - B1 - chore: add .gitignore and remove accidental .DS_Store and duplicate city_day 2.csv
+2026-12-19 - B2 - docs: add README describing the notebook, data and its stored state
